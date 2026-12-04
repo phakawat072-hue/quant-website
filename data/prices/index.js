@@ -1,6 +1,6 @@
 QL.data.setManifest({
  "updated": "2026-12-03",
- "generatedAt": "2026-12-03T21:43:42+00:00",
+ "generatedAt": "2026-12-04T11:12:10+00:00",
  "tickers": [
   {
    "ticker": "AAPL",
